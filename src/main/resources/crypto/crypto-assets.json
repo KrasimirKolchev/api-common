@@ -1,0 +1,166 @@
+[
+  {
+    "symbol": "BTC",
+    "slug": "bitcoin"
+  },
+  {
+    "symbol": "ETH",
+    "slug": "ethereum"
+  },
+  {
+    "symbol": "BNB",
+    "slug": "bnb"
+  },
+  {
+    "symbol": "XRP",
+    "slug": "xrp"
+  },
+  {
+    "symbol": "SOL",
+    "slug": "solana"
+  },
+  {
+    "symbol": "ADA",
+    "slug": "cardano"
+  },
+  {
+    "symbol": "DOGE",
+    "slug": "dogecoin"
+  },
+  {
+    "symbol": "TRX",
+    "slug": "tron"
+  },
+  {
+    "symbol": "DOT",
+    "slug": "polkadot-new"
+  },
+  {
+    "symbol": "AVAX",
+    "slug": "avalanche"
+  },
+  {
+    "symbol": "SHIB",
+    "slug": "shiba-inu"
+  },
+  {
+    "symbol": "LINK",
+    "slug": "chainlink"
+  },
+  {
+    "symbol": "LTC",
+    "slug": "litecoin"
+  },
+  {
+    "symbol": "BCH",
+    "slug": "bitcoin-cash"
+  },
+  {
+    "symbol": "UNI",
+    "slug": "uniswap"
+  },
+  {
+    "symbol": "XLM",
+    "slug": "stellar"
+  },
+  {
+    "symbol": "ETC",
+    "slug": "ethereum-classic"
+  },
+  {
+    "symbol": "ATOM",
+    "slug": "cosmos"
+  },
+  {
+    "symbol": "NEAR",
+    "slug": "near-protocol"
+  },
+  {
+    "symbol": "APT",
+    "slug": "aptos"
+  },
+  {
+    "symbol": "FIL",
+    "slug": "filecoin"
+  },
+  {
+    "symbol": "ALGO",
+    "slug": "algorand"
+  },
+  {
+    "symbol": "HBAR",
+    "slug": "hedera"
+  },
+  {
+    "symbol": "RENDER",
+    "slug": "render-token"
+  },
+  {
+    "symbol": "ICP",
+    "slug": "internet-computer"
+  },
+  {
+    "symbol": "SAND",
+    "slug": "the-sandbox"
+  },
+  {
+    "symbol": "AAVE",
+    "slug": "aave"
+  },
+  {
+    "symbol": "XTZ",
+    "slug": "tezos"
+  },
+  {
+    "symbol": "THETA",
+    "slug": "theta-network"
+  },
+  {
+    "symbol": "GRT",
+    "slug": "the-graph"
+  },
+  {
+    "symbol": "CRV",
+    "slug": "curve-dao-token"
+  },
+  {
+    "symbol": "LDO",
+    "slug": "lido-dao"
+  },
+  {
+    "symbol": "ARB",
+    "slug": "arbitrum"
+  },
+  {
+    "symbol": "OP",
+    "slug": "optimism-ethereum"
+  },
+  {
+    "symbol": "INJ",
+    "slug": "injective"
+  },
+  {
+    "symbol": "SUI",
+    "slug": "sui"
+  },
+  {
+    "symbol": "SEI",
+    "slug": "sei"
+  },
+  {
+    "symbol": "PEPE",
+    "slug": "pepe"
+  },
+  {
+    "symbol": "JUP",
+    "slug": "jupiter-ag"
+  },
+  {
+    "symbol": "STX",
+    "slug": "blockstack"
+  },
+  {
+    "symbol": "USDC",
+    "slug": "usd-coin"
+  }
+]
