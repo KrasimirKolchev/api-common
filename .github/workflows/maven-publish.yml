@@ -28,11 +28,14 @@ jobs:
           java-version: '17'
           cache: maven
           server-id: github
-          settings-path: ${{ github.workspace }}
+          server-username: GITHUB_ACTOR
+          server-password: GITHUB_TOKEN
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Verify Maven project
         if: github.event_name == 'pull_request'
-        run: mvn -B verify
+        run: mvn -B -ntp verify
 
       - name: Build and publish package
         if: github.event_name == 'push'
