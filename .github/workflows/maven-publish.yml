@@ -36,6 +36,23 @@ jobs:
 
       - name: Build and publish package
         if: github.event_name == 'push'
-        run: mvn -B deploy
+        shell: bash
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for attempt in 1 2 3 4; do
+            echo "Maven deployment attempt $attempt"
+
+            if mvn -B -ntp deploy; then
+              exit 0
+            fi
+
+            if [ "$attempt" -lt 4 ]; then
+              delay=$((attempt * 30))
+              echo "Deployment failed. Retrying in ${delay} seconds..."
+              sleep "$delay"
+            fi
+          done
+
+          echo "Maven deployment failed after 4 attempts."
+          exit 1
