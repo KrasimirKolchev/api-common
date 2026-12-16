@@ -35,7 +35,7 @@ jobs:
 
       - name: Verify Maven project
         if: github.event_name == 'pull_request'
-        run: mvn -B -ntp verify
+        run: ./mvnw -B -ntp verify
 
       - name: Build and publish package
         if: github.event_name == 'push'
@@ -46,7 +46,7 @@ jobs:
           for attempt in 1 2 3 4; do
             echo "Maven deployment attempt $attempt"
 
-            if mvn -B -ntp deploy; then
+            if ./mvnw -B -ntp deploy; then
               exit 0
             fi
 
